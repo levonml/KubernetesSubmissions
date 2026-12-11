@@ -59,3 +59,7 @@
 - [4.9](https://github.com/levonml/KubernetesSubmissions/tree/4.9)
 - [4.10_source_code](https://github.com/levonml/the_project_source_code/tree/4.10)
 - [4.10_configurations](https://github.com/levonml/the_project_configurations/tree/4.10)
+
+### Chapter 6
+
+- [5.1](https://github.com/levonml/Kubernetes_CRD/tree/5.1)
