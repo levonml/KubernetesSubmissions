@@ -10,7 +10,7 @@ namespace: staging
 images:
 - name: PROJECT/IMAGE_BACKEND
   newName: levonml/4-9-todo-backend-staging
-  newTag: 24ca9fa0f95fa81e81eaf0087f62935bdee261e3
+  newTag: 9928a8792fb321315f719283d2f3ce29c5f23a3b
 - name: PROJECT/IMAGE_FRONTEND
   newName: levonml/4-9-the-project-staging
-  newTag: 24ca9fa0f95fa81e81eaf0087f62935bdee261e3
+  newTag: 9928a8792fb321315f719283d2f3ce29c5f23a3b
